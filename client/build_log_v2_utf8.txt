@@ -1,0 +1,97 @@
+﻿
+> build
+> vite build
+
+[36mvite v5.4.20 [32mbuilding for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 4 modules transformed.
+npm : [31mx[39m 
+Build failed in 909ms
+At line:1 char:1
++ npm run build -- > 
+build_log_v2.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo   
+           : 
+NotSpecified: (    
+[31mx[39m Build 
+fail    ed in 
+909ms:String) [    
+], RemoteException
+    + 
+FullyQualifiedError  
+  Id : 
+NativeCommandErr    
+or
+ 
+[31merror during 
+build:
+[31m[vite]: Rollup 
+failed to resolve 
+import "@/components/
+ui/tooltip" from 
+"C:/KTW properties ba
+ckup/RadiantParallax/
+client/src/App.tsx".
+This is most likely 
+unintended because 
+it can break your 
+application at 
+runtime.
+If you do want to 
+externalize this 
+module explicitly 
+add it to
+`build.rollupOptions.
+external`[31m
+    at viteWarn (file
+:///C:/KTW%20properti
+es%20backup/RadiantPa
+rallax/node_modules/v
+ite/dist/node/chunks/
+dep-D_zLpgQd.js:65854
+:17)
+    at 
+onRollupWarning (file
+:///C:/KTW%20properti
+es%20backup/RadiantPa
+rallax/node_modules/v
+ite/dist/node/chunks/
+dep-D_zLpgQd.js:65886
+:5)
+    at onwarn (file:/
+//C:/KTW%20properties
+%20backup/RadiantPara
+llax/node_modules/vit
+e/dist/node/chunks/de
+p-D_zLpgQd.js:65549:7
+)
+    at file:///C:/KTW
+%20properties%20backu
+p/RadiantParallax/nod
+e_modules/rollup/dist
+/es/shared/node-entry
+.js:19452:13
+    at Object.logger 
+[as onLog] (file:///C
+:/KTW%20properties%20
+backup/RadiantParalla
+x/node_modules/rollup
+/dist/es/shared/node-
+entry.js:21178:9)
+    at ModuleLoader.h
+andleInvalidResolvedI
+d (file:///C:/KTW%20p
+roperties%20backup/Ra
+diantParallax/node_mo
+dules/rollup/dist/es/
+shared/node-entry.js:
+20067:26)
+    at file:///C:/KTW
+%20properties%20backu
+p/RadiantParallax/nod
+e_modules/rollup/dist
+/es/shared/node-entry
+.js:20025:26[39m
+
